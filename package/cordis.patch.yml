@@ -1,0 +1,5 @@
+# dsh-qoder-input bundle 的加载配置：单包单插件。
+# 安装后 Host 会按这条 insert 把插件行放进当前 profile。
+- insert:
+    - id: qoder-input
+      name: dsh-qoder-input
