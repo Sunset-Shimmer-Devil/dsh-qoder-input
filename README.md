@@ -40,4 +40,4 @@ plugin_manager({ action: "install_bundle", target: "<绝对路径>/dist/dsh-qode
 
 ## 许可
 
-MIT（见 [package/package.json](package/package.json)）。
+MIT（见 [LICENSE](LICENSE) 与 [package/package.json](package/package.json)）。
